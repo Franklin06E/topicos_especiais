@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidade Conectada – Minhas Ocorrências</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="com-navbar">
+
+    <header>
+        <span class="logo">Cidade Conectada</span>
+        <div id="navbar">
+            <div id="nav-links">
+                <a href="menu.html"><i class="fa-solid fa-house"></i><span> Início</span></a>
+                <a href="minhas-ocorrencias.html"><i class="fa-solid fa-list-check"></i><span> Minhas Ocorrências</span></a>
+                <a href="cadastrar-ocorrencia.html"><i class="fa-solid fa-circle-plus"></i><span> Nova Ocorrência</span></a>
+                <a href="login.html" class="sair"><i class="fa-solid fa-right-from-bracket"></i><span> Sair</span></a>
+            </div>
+        </div>
+    </header>
+
+    <dialog id="janelaStatus">
+        <form id="formStatus">
+            <label for="novoStatus">
+                Selecione o novo status da ocorrência:
+                <select id="novoStatus">
+                    <option value="" selected disabled hidden>Selecione o novo status...</option>
+                    <option value="Agendada" id="agendada">Agendada</option>
+                    <option value="Em Andamento" id="emAndamento">Em Andamento</option>
+                    <option value="Resolvida" id="resolvida">Resolvida</option>
+                </select>
+            </label>
+            <label for="dataAgendamento">
+                Data do agendamento:
+                <input type="date" id="dataAgendamento" name="dataAgendamento"/>
+            </label>
+            <label for="novaMensagem">
+                Adicione uma mensagem de atualização *:
+                <textarea id="novaMensagem" placeholder="Digite uma mensagem de atualização..." required></textarea>
+            </label>
+            <button type="submit" id="btnAtualizarStatus">Atualizar Status</button>
+        </form>
+    </dialog>
+
+    <div class="pagina-conteudo">
+        <div id="ocorrencias">
+            <h2>Veja o andamento de suas ocorrências aqui</h2>
+            <div id="ocorrencia-lista"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

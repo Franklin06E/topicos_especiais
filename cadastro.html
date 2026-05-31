@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidade Conectada – Cadastro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sem-navbar">
+    <h1>Seja Bem-vindo ao Cidade Conectada</h1>
+    <h2>Realize o cadastro</h2>
+
+    <form class="formulario" id="cadastro-form">
+        <label for="name">
+            Nome Completo *:
+            <input type="text" id="name" placeholder="Digite seu nome completo" required >
+        </label>
+        <label for="cpf">
+            CPF *:
+            <input type="text" id="cpf" minlength="11" maxlength="11" placeholder="Somente números" required>
+        </label>
+        <label for="email">
+            Email *:
+            <input type="email" id="email" placeholder="Digite seu email" required>
+        </label>
+        <label for="password">
+            Senha *:
+            <input type="password" id="password" placeholder="Digite sua senha" required>
+        </label>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <p style="margin-top: 12px; font-size: 0.9rem;">
+        Já tem conta? <a href="login.html">Faça login aqui</a>
+    </p>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

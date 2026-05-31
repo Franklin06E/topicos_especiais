@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidade Conectada – Início</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="com-navbar">
+
+     <header>
+        <span class="logo">Cidade Conectada</span>
+        <div id="navbar">
+            <div id="nav-links">
+                <a href="menu.html"><i class="fa-solid fa-house"></i><span> Início</span></a>
+                <a href="minhas-ocorrencias.html"><i class="fa-solid fa-list-check"></i><span> Minhas Ocorrências</span></a>
+                <a href="cadastrar-ocorrencia.html"><i class="fa-solid fa-circle-plus"></i><span> Nova Ocorrência</span></a>
+                <a href="login.html" class="sair"><i class="fa-solid fa-right-from-bracket"></i><span> Sair</span></a>
+            </div>
+        </div>
+    </header>
+    <div class="pagina-conteudo">
+        <div class="metricas">
+
+            <div id="cards">
+                <p>Resumo das Ocorrências</p>
+                <div class="card">
+                    <i class="fa-regular fa-clipboard"></i>
+                    <h1 id="Total"></h1>
+                    <p>Registradas</p>
+                </div>
+                <div class="card">
+                    <i class="fa-regular fa-flag"></i>
+                    <h1 id="emAberto"></h1>
+                    <p>Em Aberto</p>
+                </div>
+                <div class="card">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <h1 id="Agendadas"></h1>
+                    <p>Agendadas</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-person-digging"></i>
+                    <h1 id="emAndamento"></h1>
+                    <p>Em Andamento</p>
+                </div>
+                <div class="card">
+                    <i class="fa-regular fa-circle-check"></i>
+                    <h1 id="Solucionadas"></h1>
+                    <p>Solucionadas</p>
+                </div>
+            </div>
+
+            <div id="progress">
+                <h1>Progresso Geral das Ocorrências</h1>
+                <p>Percentual das ocorrências finalizadas em relação ao total</p>
+                <h1 id="progresso"></h1>
+                <p>foram finalizadas com sucesso</p>
+                <div id="barraContainer">
+                    <div id="barraProgresso"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

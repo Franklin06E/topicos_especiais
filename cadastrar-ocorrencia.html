@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidade Conectada – Nova Ocorrência</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="com-navbar">
+     <header>
+        <span class="logo">Cidade Conectada</span>
+        <div id="navbar">
+            <div id="nav-links">
+                <a href="menu.html"><i class="fa-solid fa-house"></i><span> Início</span></a>
+                <a href="minhas-ocorrencias.html"><i class="fa-solid fa-list-check"></i><span> Minhas Ocorrências</span></a>
+                <a href="cadastrar-ocorrencia.html"><i class="fa-solid fa-circle-plus"></i><span> Nova Ocorrência</span></a>
+                <a href="login.html" class="sair"><i class="fa-solid fa-right-from-bracket"></i><span> Sair</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="pagina-conteudo">
+        <form id="form-cadastro-ocorrencia">
+            <h2>Cadastre uma nova ocorrência</h2>
+            <label>
+                Categoria:
+                <select id="Categoria" required>
+                    <option value="" selected disabled hidden>Selecione a categoria...</option>
+                    <option value="Iluminação">Iluminação</option>
+                    <option value="Pavimentação">Pavimentação</option>
+                    <option value="Saneamento">Saneamento</option>
+                    <option value="Trânsito">Trânsito</option>
+                    <option value="Buracos">Buracos</option>
+                    <option value="Lixo Acumulado">Lixo Acumulado</option>
+                    <option value="Obstrução de via">Obstrução de via</option>
+                    <option value="Outros">Outros</option>
+                </select>
+            </label>
+            <label>
+                Localização:
+                <input type="text" id="Localizacao" placeholder="Informe o local da ocorrência..." required>
+            </label>
+            <label>
+                Descrição:
+                <textarea id="Descricao" placeholder="Descreva a ocorrência..." required></textarea>
+            </label>
+            <button type="submit" id="btn-cadastrar">Cadastrar Ocorrência</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
