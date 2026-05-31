@@ -104,7 +104,7 @@ if(formularioOcorrencia){
         const user_id = user?.id;
         const id = await cliente.from('ocorrencias').select('*');
         const idProtocolo = id.data.length + 1;
-        const protocolo = `OC-${new Date().toISOString().slice(0,10).replace(/-/g,'')}-${String(idProtocolo).padStart(6, '0')}`;
+        const protocolo = `OC-${new Date().getFullYear()}-${String(idProtocolo).padStart(6, '0')}`;
         const { data, error } = await cliente.from('ocorrencias').insert([
             {
                 protocolo: protocolo,
