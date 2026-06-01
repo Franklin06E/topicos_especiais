@@ -283,6 +283,9 @@ body.com-navbar {
 }
 
 @media (max-width: 768px) {
+    .card {
+        width: 80px;
+    }
     header .logo {
         font-size: 0.9rem;
     }
